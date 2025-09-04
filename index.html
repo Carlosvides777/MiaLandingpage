@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
 </style>
     <title>Mi CV - Landing Page</title>
     <link rel="stylesheet" href="./Style.css">
@@ -13,24 +13,27 @@
 
     <header class="header">
         <nav class="nav">
-            <ul class="nav-list">
-                <li class="nav-item"><a href="#inicio" class="nav-link">Inicio</a></li>
-                <li class="nav-item"><a href="#linktree" class="nav-link">Mis Redes</a></li>
-                <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
-            </ul>
+            <details class="accordion-nav">
+                <summary class="nav-link">Menú</summary>
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="#linktree" class="nav-link">Mis Redes</a></li>
+                    <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </details>
         </nav>
     </header>
 
     <section id="inicio" class="section profile-section">
         <div class="profile-container">
             <img src="./carlos.jpg" alt="Tu Foto de Perfil" class="profile-photo">
-            <h1 class="profile-name">Carlos Vides</h1>
+            <h1 class="profile-name">Carlos Vides 11°4</h1>
             <p class="profile-summary">
-            Soy un futuro Ingeniero Electrico. Me defino como una persona dedicada, honesta y comprometida con el aprendizaje constante. Mi pasión por la tecnología y la energía me motiva a seguir creciendo y aportar soluciones responsables al mundo.
+                Soy un futuro Ingeniero Electrico. Me defino como una persona dedicada, honesta y comprometida con el aprendizaje constante. Mi pasión por la tecnología y la energía me motiva a seguir creciendo y aportar soluciones responsables al mundo.
             </p>
             <div class="contact-info">
                 <p><strong>Correo:</strong><a href="mailto:elias.vance.dev@email.com">carlosandresvidesmartinez94@gmail.com</a></p>
-                <p><strong>Teléfono:</strong><a href="http://wa.me/+573105551234" target="_blank" rel="noopener noreferrer">+57 3105104995</a></p>
+                <p><strong>Teléfono:</strong><a href="http://wa.me/+57" target="_blank" rel="noopener noreferrer">+57 3105104995</a></p>
             </div>
         </div>
     </section>
@@ -41,13 +44,13 @@
             <h3>Estudios Realizados</h3>
             <ul class="list">
                 <li>
-                    <h4>Ingenieria Electrica | Universidad de Antioquia</h4>
-                    <p>Ingenieria Electrica | Año de Finalización: 2028</p>
+                    <h4>Ingenieria Electrica |  Universidad de Antioquia</h4>
+                    <p>Ingenieria Electrico | Año de Finalización: 2028</p>
                     <P>Descripción: Forma profesionales que diseñan, mantienen y optimizan sistemas eléctricos, desde la generación de energía hasta la automatización industrial.</P>
                 </li>
                 <li>
                     <h4>Ingeniería de Sistemas | Universidad de Antioquia</h4>
-                    <p>Ingeniero de Sistemas | Año de Finalización: 2027</p>
+                    <p>Ingeniero de Sistemas| Año de Finalización: 2027</p>
                     <p>Descripción: Prepara expertos en el diseño, desarrollo y gestión de sistemas informáticos y tecnológicos para resolver problemas complejos..</p>
                 </li>
             </ul>
@@ -55,12 +58,12 @@
             <h3>Experiencia Laboral</h3>
             <ul class="list">
                 <li>
-                    <h4>Mantenimiento de planta  | Ecopetrol</h4>
-                    <p>Enero 2029 - Diciembre 2029<br>Descripción: Trabajé en el área de mantenimiento de planta, realizando labores de inspección, reparación y mantenimiento preventivo y correctivo de equipos e instalaciones industriales, asegurando el buen funcionamiento y la continuidad operativa de la planta.</p>
+                    <h4>Mantenimiento de planta | Ecopetrol</h4>
+                    <p>Enero 2029 - Diciembre 2029 <br>Descripción: Trabajé en el área de mantenimiento de planta, realizando labores de inspección, reparación y mantenimiento preventivo y correctivo de equipos e instalaciones industriales, asegurando el buen funcionamiento y la continuidad operativa de la planta.</p>
                 </li>
                 <li>
                     <h4>Instalacion de paneles solares | Trabajo Independiente </h4>
-                    <p>Julio 2029 - Presente <br>Descripción: Realice la instalacion de una energia renovable en un area recidencial </p>
+                    <p>Julio 2029 - Agosto 2029 <br>Descripción: Realice la instalacion de una energia renovable en un area recidencial</p>
                 </li>
             </ul>
         </div>
@@ -72,8 +75,8 @@
             <div class="skill-group">
                 <h3>Habilidades Técnicas</h3>
                 <ul class="list-inline">
-                    <li>Mantenimiento preventivo y correctivo de equipos industriales</li>
                     <li>Lectura e interpretación de planos eléctricos y mecánicos</li>
+                    <li>Mantenimiento preventivo y correctivo de equipos industriales</li>
                     <li>Manejo de herramientas y equipos de medición</li>
                     <li>Conocimiento en sistemas eléctricos y electrónicos</li>
                     <li>Diagnóstico y resolución de fallas técnicas</li>
@@ -96,8 +99,8 @@
         <h2 class="section-title">Mis Redes y Proyectos</h2>
         <div class="linktree-container">
             <img src="./carlos.jpg" alt="Tu Foto de Perfil" class="profile-photo">
-            <a href="URL_GITHUB" target="_blank" class="linktree-link"><strong>GitHub</strong></a>
-            <a href="https://www.instagram.com/an_dresvm/?next=%2F" target="_blank" class="linktree-link"><strong>Instagram</strong></a>
+            <a href="https://www.tiktok.com" target="_blank" class="linktree-link"><strong>tiktok</strong></a>
+            <a href="https://www.instagram.com/an_dresvm/" target="_blank" class="linktree-link"><strong>Instagram</strong></a>
             <a href="URL_PORTAFOLIO" target="_blank" class="linktree-link"><strong>Portafolio</strong></a>
             </div>
     </section>
